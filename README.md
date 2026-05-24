@@ -15,3 +15,7 @@ Payment URI:
 `bitcoin:bc1qmfcnh92h8k4r2jdd05whajhd70lvxfvucl9s6n?amount=0.006&label=Open-source%20bounty%20PR%20sprint&message=Payment%20for%20Open-source%20bounty%20PR%20sprint`
 
 Only pay if you intentionally want this exact service. This is payment for work, not an investment or promised return.
+
+Recent public work:
+
+- FreeCAD Documentation Project: [Update Developer Hub with current FreeCAD developer resources](https://github.com/Reqrefusion/FreeCAD-Documentation-Project/pull/341)
